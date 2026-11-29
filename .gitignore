@@ -1,0 +1,45 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local widget preferences
+settings.json
+*-settings.json
+*-preferences.json
+
+# Weather and location cache
+weather.json
+location.json
+*.cache
+cache/
+
+# Personal background images
+background.jpg
+source.jpg
+weather-cal-plus-background-mode.txt
+
+# Local widget storage
+weather-cal-plus-v2/
+weather-cal-plus-v3/
+weather-cal-plus-v4/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+tokens.json
+*.pem
+*.key
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.bak
+*.log
