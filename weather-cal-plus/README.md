@@ -1,115 +1,167 @@
-Weather Cal Plus
+# Weather Cal Plus
 
-Your day, weather, and calendar — beautifully combined.
+> Your day, weather, and calendar — beautifully combined.
 
-A customizable all-in-one iOS widget for Scriptable, featuring native transparency, adaptive layouts, and smart refresh controls.
+![Version](https://img.shields.io/badge/Version-4.3.1-blue)
+![Platform](https://img.shields.io/badge/Platform-iOS-black)
+![Scriptable](https://img.shields.io/badge/Scriptable-Widget-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-Version: 4.3.1
+A customizable, minimal, all-in-one weather and calendar widget for Scriptable, featuring native transparency, adaptive layouts, and smart refresh controls.
 
-Edition: Native Transparency & Smart Refresh
+## Preview
 
-Features
+<p align="center">
+  <img src="screenshots/native-transparent.png" width="46%" alt="Native Transparency">
+  <img src="screenshots/dark-background.png" width="46%" alt="Dark Wallpaper">
+</p>
 
-* Native transparent background
-* Automatic wallpaper alignment
-* Current weather conditions
-* Next-hour weather forecast
-* Daily high and low temperatures
-* Sunrise and sunset information
-* Battery percentage and charging status
-* Custom calendar selection
-* Celsius and Fahrenheit support
-* Customizable widget padding
-* Independent widget, weather, and GPS refresh settings
-* Offline weather cache
-* Photo, gradient, and solid backgrounds
-* Persistent preferences
-* Built-in diagnostics
-* No weather API key required
+Same widget. Different wallpapers. Seamless integration.
 
-Smart Refresh
+## Features
 
-Setting	Default	Custom Range
-Widget Refresh	15 min	1–1440 min
-Weather Cache	15 min	5–1440 min
-GPS Cache	60 min	5–1440 min
+### Native Transparency
 
-Actual widget refresh frequency is managed by iOS and may differ from the requested interval.
+- Native transparent background
+- Automatic wallpaper alignment
+- No manual screenshot cropping required in native mode
+- Photo, gradient, and solid background options
+- Customizable widget padding
 
-Requirements
+### Weather
 
-* iPhone or iPad
-* Scriptable app
-* Internet connection for weather updates
-* Location permission for local weather
-* Calendar permission for upcoming events
-* iOS 27.2 or later and a compatible Scriptable version for native transparency
+- Current weather conditions
+- Next-hour weather forecast
+- Daily high and low temperatures
+- Temperature range indicator
+- Sunrise and sunset information
+- Celsius and Fahrenheit support
+- Automatic location detection
+- Open-Meteo integration
+- No weather API key required
+- Offline weather cache
 
-Recommended widget size: Large
+### Calendar
 
-Download Scriptable
+- Custom calendar selection
+- Upcoming calendar events
+- Configurable event limit
+- Configurable calendar date range
+- All-day event support
+- Ongoing event filtering
+- Calendar color indicators
 
-Installation
+### Device Information
 
-1. Download both JavaScript files:
-    * weather-cal-plus.js
-    * weather-cal-plus-engine.js
-2. Import both files into Scriptable.
-3. Keep their original filenames.
-4. Run weather-cal-plus inside Scriptable.
-5. Grant the required permissions.
-6. Configure your preferred settings.
+- Battery percentage
+- Charging status
+- Current date and location
+
+## Smart Refresh
+
+Weather Cal Plus 4.3.1 introduces independent refresh controls.
+
+| Setting | Purpose |
+| --- | --- |
+| Widget refresh | Requested widget update interval |
+| Weather cache | Weather data cache duration |
+| GPS cache | Location data cache duration |
+
+Available presets:
+
+`1` · `3` · `5` · `10` · `15` · `30` · `45` · `60` · `120` minutes
+
+Custom widget refresh intervals from 1 to 1440 minutes are also supported.
+
+<p align="center">
+  <img src="screenshots/smart-interval.PNG" width="46%" alt="Smart Refresh">
+  <img src="screenshots/refresh-interval.PNG" width="46%" alt="Refresh Interval">
+</p>
+
+> Actual widget refresh frequency is controlled by iOS. Selected intervals are requests, not guaranteed update schedules.
+
+## Customization
+
+Configure your widget directly through the English settings interface.
+
+<p align="center">
+  <img src="screenshots/settings.PNG" width="30%" alt="Settings">
+  <img src="screenshots/preferences.PNG" width="30%" alt="Preferences">
+  <img src="screenshots/quick-menu.PNG" width="30%" alt="Quick Menu">
+</p>
+
+- Persistent preferences
+- Calendar selection
+- Temperature units
+- Background customization
+- Independent refresh settings
+- Manual weather and GPS refresh
+- Diagnostics
+- Export preferences as JSON
+- Clear weather cache
+- Reset preferences
+
+## Requirements
+
+- iPhone or iPad
+- Scriptable app
+- Compatible iOS and Scriptable versions
+- Internet connection for weather updates
+- Location and calendar permissions
+
+Native transparency requires a compatible version of iOS and Scriptable.
+
+Large widgets are recommended.
+
+[Download Scriptable](https://apps.apple.com/app/scriptable/id1405459188)
+
+## Installation
+
+1. Install Scriptable from the App Store.
+2. Download both JavaScript files:
+   - [weather-cal-plus.js](weather-cal-plus.js)
+   - [weather-cal-plus-engine.js](weather-cal-plus-engine.js)
+3. Import both scripts into Scriptable.
+4. Keep the original script names unchanged.
+5. Run `weather-cal-plus` to configure your preferences.
+6. Grant the required permissions.
 7. Add a large Scriptable widget to your Home Screen.
-8. Select weather-cal-plus as the widget script.
+8. Select `weather-cal-plus` as the widget script.
 
-Both JavaScript files are required.
+## Privacy
 
-Native Transparency
+Weather Cal Plus follows a local-first approach.
 
-Native transparency allows the widget to blend into your Home Screen without manually capturing or cropping wallpaper screenshots.
+Location coordinates are used to retrieve weather forecasts through Open-Meteo.
 
-On compatible devices, native transparency is enabled by default.
+See the [Privacy Policy](PRIVACY.md) for more information.
 
-Alternative background options remain available for older devices. Legacy screenshot cropping may require manual calibration and is not compatible with every screen size.
+## Project Status
 
-Privacy
+- Current version: 4.3.1
+- Edition: Native Transparency & Smart Refresh
+- Cross-device compatibility testing is ongoing.
 
-Calendar information and preferences are processed locally on your device.
+See the [Changelog](CHANGELOG.md) for version history.
 
-Location coordinates are sent to Open-Meteo to retrieve weather forecasts.
+## Credits
 
-See Privacy Policy for more information.
+Weather Cal Plus is based on the original [Weather Cal](https://github.com/mzeryck/Weather-Cal) by Maxwell Zeryck.
 
-Weather Provider
+Special thanks to Maxwell Zeryck for creating the original Weather Cal project and making it available to the Scriptable community.
 
-Weather data provided by Open-Meteo.
+Weather Cal Plus modifications and enhancements are maintained by **DarKidoz** under the **WidgetLab** project.
 
-Use of the weather service is subject to Open-Meteo’s terms.
+Weather data provided by [Open-Meteo](https://open-meteo.com/).
 
-Changelog
+## License
 
-See CHANGELOG.md for version history and improvements.
+Distributed under the [MIT License](../LICENSE).
 
-Feedback & Contributions
+---
 
-Bug reports, feature requests, and suggestions are welcome.
-
-Please use GitHub Issues to share your feedback.
-
-Credits
-
-* Original inspiration: Weather Cal by Maxwell Zeryck.
-* Weather Cal Plus development and customization: DarKidoz.
-* Weather data: Open-Meteo.
-
-License
-
-Intended for release under the MIT License, subject to confirmation of the original source license.
-
-⸻
-
-WidgetLab
-
-Small widgets. Endless possibilities.
-
-Made with ❤️ for the Scriptable community.
+<p align="center">
+  <strong>WidgetLab</strong><br>
+  Small widgets. Endless possibilities.<br><br>
+  Made with ❤️ for the Scriptable community.
+</p>
