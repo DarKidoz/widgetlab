@@ -89,7 +89,7 @@ Change your wallpaper without rebuilding your widget background.
 - [x] Weather Cal Plus native transparency
 - [x] Weather Cal Plus smart refresh controls
 - [x] Documentation and screenshots
-- [ ] Weather Cal Plus public release
+- [x] Weather Cal Plus public release
 - [ ] Codex Quota Plus public release
 - [ ] Cross-device compatibility improvements
 - [ ] More widgets
