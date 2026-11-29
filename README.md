@@ -17,7 +17,7 @@ WidgetLab focuses on creating practical widgets that blend naturally into your i
 ### Weather Cal Plus
 
 ![Version](https://img.shields.io/badge/Version-4.3.1-blue)
-![Status](https://img.shields.io/badge/Status-Preparing%20for%20release-orange)
+![Status](https://img.shields.io/badge/Status-Released-brightgreen)
 
 Your day, weather, and calendar — beautifully combined.
 
@@ -37,6 +37,7 @@ Your day, weather, and calendar — beautifully combined.
 - Customizable preferences
 - No weather API key required
 
+**[⬇ Download Weather Cal Plus 4.3.1](https://github.com/DarKidoz/widgetlab/releases/tag/weather-cal-plus-v4.3.1)**
 **[Explore Weather Cal Plus →](weather-cal-plus/README.md)**
 
 [Installation](weather-cal-plus/README.md#installation) · [Changelog](weather-cal-plus/CHANGELOG.md) · [Privacy](weather-cal-plus/PRIVACY.md)
